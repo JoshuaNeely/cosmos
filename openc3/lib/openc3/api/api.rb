@@ -36,6 +36,11 @@ begin
 rescue LoadError
   # LoadError expected for Core
 end
+begin
+  require 'openc3-enterprise/api/authz_api'
+rescue LoadError
+  # LoadError expected for Core
+end
 
 
 module OpenC3
